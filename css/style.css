@@ -1,0 +1,43 @@
+/*
+ Theme Name:   GeneratePress Child
+ Theme URI:    https://generatepress.com
+ Description:  Default GeneratePress child theme
+ Author:       Tom Usborne
+ Author URI:   https://tomusborne.com
+ Template:     generatepress
+ Version:      0.1
+*/
+
+/* GENERAL STYLES */
+.center {text-align:center;}
+.italic {font-style: italic;}
+.wpcf7-text, .wpcf7-submit, .wpcf7-dynamictext, input[type=number], select {width: 100%;}
+.main-navigation .menu-bar-items {display: none;}
+.searchandfilter h4 { margin: 0 0 10px 0;padding: 5px 0 5px;font-size: 13px;text-transform: uppercase;font-weight: 700;border-bottom: 1px solid #d9d9d9;}
+.searchandfilter ul li li {font-size: 12px;}
+.inside-left-sidebar, .searchandfilter ul {margin-left: 0;}
+
+/* Hides the reCAPTCHA on every page */
+.grecaptcha-badge {visibility: hidden !important;}
+.gb-container-cc6eeb17:after {mix-blend-mode: multiply;}
+.gb-container-d67fac4d:after {mix-blend-mode: multiply;}
+.gb-container-4d1db525:after {mix-blend-mode: multiply;}
+
+
+@media (min-width: 1025px) {
+/* CSS in here for desktop only */
+
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+/* CSS in here for tablet only */
+
+}
+
+
+@media (max-width: 768px) {
+/* CSS in here for mobile only */
+nav#secondary-navigation.toggled .main-nav > ul >li {text-align: center !important;}
+.secondary-nav-below-header .secondary-navigation .inside-navigation.grid-container, .secondary-nav-above-header .secondary-navigation .inside-navigation.grid-container {padding: 0px 0px 0px 0px !important;}
+nav#site-navigation {display: none;}
+}
